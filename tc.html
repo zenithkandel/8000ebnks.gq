@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+<body>
+    
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>8000e BNKS | Time Converter</title>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
+    </head>
+
+    <body>
+<nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="https://www.8000ebnks.gq/">Budhanilkantha School</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul style="color: white;" class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item" title="This Is The HomePage Of This Website">
+                        <a class="nav-link" aria-current="page" href="https://www.8000ebnks.gq/">Home</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has A Contact Form Which Helps You To Contact With Us">
+                        <a class="nav-link" href="https://www.8000ebnks.gq/contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has The Bio-Data Of The Creators Of This Website">
+                        <a class="nav-link" href="https://www.8000ebnks.gq/about.html">About Us</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has Your And Your Friend's Name, Roll-No, Aim, Photo.">
+                        <a class="nav-link" href="https://www.8000ebnks.gq/id.html">Student Id</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link active dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            More From Us
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="https://www.8000ebnks.gq/tc.html">Time Converter</a></li>
+                            <li title="This Page Has A Simple Calculator."><a class="dropdown-item"
+                                    href="https://www.8000ebnks.gq/calc.html">Calculator</a></li>
+                            <li title="This Page Has A Thin Which Makes The Text Reversed, For Example Hello-olleH."><a
+                                    class="dropdown-item" href="https://www.8000ebnks.gq/reverser">Text Reverser</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li title="This Page Has All The Sources Which Were Used To Make This Website"><a
+                                    class="dropdown-item" href="https://www.8000ebnks.gq/src">Source</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br><br><br>
+       
+        <div id="input">
+            <p class="top-mth-txt">Minute To Hour</p>
+            <div class="minToHour">
+                <input placeholder="Minute" type="number" id="min1" onkeyup="min1()">
+                <br class="br"><span>To</span><br class="br">
+                <input readonly type="text" id="hour2" placeholder="Hour" onclick="copyhr()"><span
+                    id="txt-copy">Copied</span><br><br><br><br>
+                <p>Hour To Minute</p>
+            </div>
+            <div class="hourToMinute">
+                <input placeholder="Hour" type="number" id="hour1" onkeyup="hour1()">
+                <br class="br"><span>To</span><br class="br">
+                <input readonly type="text" id="min2" placeholder="Minute" onclick="copymin()"><span
+                    id="txt-copy1">Copied</span><br><br><br><br>
+                <p>Second To Hour</p>
+            </div>
+            <div class="secToHour">
+                <input placeholder="Second" type="number" id="sec1" onkeyup="sec1()">
+                <br class="br"><span>To</span><br class="br">
+                <input readonly type="text" id="hour2.0" placeholder="Hour" onclick="copyhr20()"><span
+                    id="txt-copy2">Copied</span><br><br><br><br>
+                <p>Hour To Second</p>
+            </div>
+            <div class="hourToSec">
+                <input placeholder="Hour" type="number" id="hour1.0" onkeyup="hour2()">
+                <br class="br"><span>To</span><br class="br">
+                <input readonly type="text" id="sec2" placeholder="Second" onclick="copysec()"><span
+                    id="txt-copy3">Copied</span>
+            </div>
+        </div>
+
+        <script>
+            function min1() {
+                let min = document.getElementById("min1");
+                let hour = document.getElementById("hour2");
+                hour.value = min.value / 60;
+            }
+            function hour1() {
+                let min = document.getElementById("hour1");
+                let hour = document.getElementById("min2");
+                hour.value = min.value * 60;
+            }
+            function sec1() {
+                let min = document.getElementById("sec1");
+                let hour = document.getElementById("hour2.0");
+                hour.value = min.value / 3600;
+            }
+            function hour2() {
+                let min = document.getElementById("hour1.0");
+                let hour = document.getElementById("sec2");
+                hour.value = min.value * 3600;
+            }
+            function copyhr() {
+                var copyText = document.getElementById("hour2");
+                copyText.select();
+                copyText.setSelectionRange(0, 99999)
+                document.execCommand("copy");
+
+                //Fade In Text Animation For "Copied!"
+                let txt = document.getElementById('txt-copy')
+                txt.style.display='block';  
+                setTimeout(function(){txt.style.animation = 'fadeOut 1s ease';}, 2000)
+                setTimeout(function(){txt.style.display = 'none';}, 3000)
+            }
+            function copymin() {
+                var copyText = document.getElementById("min2");
+                copyText.select();
+                copyText.setSelectionRange(0, 99999)
+                document.execCommand("copy");
+
+                //Fade In Text Animation For "Copied!"
+                let txt = document.getElementById('txt-copy1')
+                txt.style.display='block';  
+                setTimeout(function(){txt.style.animation = 'fadeOut 1s ease';}, 2000)
+                setTimeout(function(){txt.style.display = 'none';}, 3000)
+            }
+            function copyhr20() {
+                var copyText = document.getElementById("hour2.0");
+                copyText.select();
+                copyText.setSelectionRange(0, 99999)
+                document.execCommand("copy");
+
+                //Fade In Text Animation For "Copied!"
+                let txt = document.getElementById('txt-copy2')
+                txt.style.display='block';  
+                setTimeout(function(){txt.style.animation = 'fadeOut 1s ease';}, 2000)
+                setTimeout(function(){txt.style.display = 'none';}, 3000)
+            }
+            function copysec() {
+                var copyText = document.getElementById("sec2");
+                copyText.select();
+                copyText.setSelectionRange(0, 99999)
+                document.execCommand("copy");
+
+                //Fade In Text Animation For "Copied!"
+                let txt = document.getElementById('txt-copy3')
+                txt.style.display='block';
+                setTimeout(function(){txt.style.animation = 'fadeOut 1s ease';}, 2000)
+                setTimeout(function(){txt.style.display = 'none';}, 3000)
+                }   
+        </script>
+        <style>
+            body {
+                background-size: cover;
+                background-postion:center;
+                background-attachment:fixed;
+                background-image: linear-gradient(90deg, rgba(65, 148, 18, 1) 0%, rgba(53, 252, 34, 1) 33%, rgba(12, 255, 114, 1) 59%, rgba(6, 255, 126, 1) 63%, rgba(5, 221, 222, 1) 100%);
+            }
+            .top-mth-txt{
+                padding-top:30px;
+            }
+            .hr {
+                position: absolute;
+                top: 54px;
+                right: 10px;
+                /* cursor: pointer; */
+            }
+
+            #txt-copy, #txt-copy1, #txt-copy2, #txt-copy3 {
+                display: none;
+                animation: fadeIn 1s ease;
+            }
+
+            @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                }
+
+                to {
+                    opacity: 1;
+                }
+            }
+
+            @keyframes fadeOut {
+                from {
+                    opacity: 1;
+                }
+
+                to {
+                    opacity: 0;
+                }
+            }
+
+            .min {
+                position: absolute;
+                top: 183px;
+                right: 10px;
+                /* cursor: pointer; */
+            }
+
+            .hr1 {
+                position: absolute;
+                top: 315px;
+                right: 10px;
+                /* cursor: pointer; */
+            }
+
+            .sec {
+                position: absolute;
+                top: 445px;
+                right: 10px;
+                /* cursor: pointer; */
+            }
+
+            .br {
+                display: none;
+            }
+
+            
+            #input {
+                text-align: center;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                background: rgba(100, 149, 237, 0.3);
+                width:500px;
+                opacity:100%;
+                height:550px;
+                box-shadow:grey 10px 10px 10px 0px;
+                
+            }
+
+            input {
+                text-align: center;
+                height: 20px;
+                width: 170px;
+                border: 2px solid black;
+            }
+
+            /* Chrome, Safari, Edge, Opera */
+            input::-webkit-outer-spin-button,
+            input::-webkit-inner-spin-button {
+                -webkit-appearance: none;
+                margin: 0;
+            }
+
+            /* Firefox */
+            input[type=number] {
+                -moz-appearance: textfield;
+            }
+
+            input {
+                cursor: pointer;
+            }
+@media screen and (max-width:11cm)
+{
+    #input{
+        width:100%;
+    } 
+        </style>
+    </body>
+
+    </html>

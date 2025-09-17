@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--Calcultor By Zenith 8038 & 8075 Jesis-->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="https://website.edigitalnepal.com/uploads/user/user-20191229061646-552.png"
+        type="image/x-icon">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0" crossorigin="anonymous">
+
+    <title>8000E BNKS | Calculator</title>
+</head>
+
+<body>
+        <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="https://www.8000ebnks.gq/">Budhanilkantha School</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul style="color: white;" class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item" title="This Is The HomePage Of This Website" >
+                        <a class="nav-link " aria-current="page" href="https://www.8000ebnks.gq/">Home</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has A Contact Form Which Helps You To Contact With Us" >
+                        <a class="nav-link" href="https://www.8000ebnks.gq/contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has The Bio-Data Of The Creators Of This Website" >
+                        <a class="nav-link" href="https://www.8000ebnks.gq/about.html">About Us</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has Your And Your Friend's Name, Roll-No, Aim, Photo." >
+                        <a class="nav-link" href="https://www.8000ebnks.gq/id.html">Student Id</a>
+                    </li>
+                    <li class="nav-item dropdown" >
+                        <a class="nav-link  active dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          More From Us
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                          <li title="This Page Has A Place Where You Can Input Your Roll-no And See Your Set"  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/tc.html">Time Converter</a></li>
+                          <li title="This Page Has A Simple Calculator."  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/calc.html">Calculator</a></li>
+                          <li title="This Page Has A Thin Which Makes The Text Reversed, For Example Hello-olleH."  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/reverser">Text Reverser</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li title="This Page Has All The Sources Which Were Used To Make This Website"  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/src">Source</a></li>
+                        </ul>
+                      </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <br><br>
+<div class="cont"></div>
+    <div class="content">
+        <img style="height: 30px;width: 30px;" src="https://www.8000ebnks.gq/favicon" alt="Logo">
+        <h2>Calculator</h2><br><br><br>
+        <input placeholder="First Number" type="number" name="" id="n1">
+        <select id="opt">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">x</option>
+            <option value="/">÷</option>
+            <option value="square">Square</option>
+            <option value="cube">Cube</option>
+            <option value="power">Power</option>
+        </select>
+        <input type="number" id="n2" placeholder="Second Number"><br><br>
+        <button onclick="calc()">Calculate</button><br><br>
+        <div id="res"></div>
+  
+    
+<script>
+function calc() {
+    let n1 = parseInt(document.getElementById("n1").value);
+    let n2 = parseInt(document.getElementById("n2").value);
+    let opt = document.getElementById("opt").value;
+    let res = document.getElementById("res");
+    let nn1 = document.getElementById("n1").value;
+    let nn2 = document.getElementById("n2").value;
+    let sum = n1 + n2;
+    let difference = n1 - n2;
+    let product = n1 * n2;
+    let quotient = n1 / n2;
+
+    if (nn1, nn2 === "") {
+        res.innerHTML = "<p style='font-weight:700;color:red; font-size:20px;'>All Fields Are Required</p>"
+    }
+
+    if (nn1, nn2 !== "") {
+        if (opt === "+") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Sum Of <span>" + n1 + "</span> and <span>" + n2 + "</span>  is  <span>" + sum + "</span>.</p>"
+            document.getElementById('n2').style.display = "inline";
+        }
+        if (opt === "-") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Difference Of <span>" + n1 + "</span> and <span>" + n2 + "</span>  is  <span>" + difference + "</span>.</p>"
+            document.getElementById('n2').style.display = "inline";
+        }
+        if (opt === "*") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Product Of <span>" + n1 + "</span> and <span>" + n2 + "</span>  is  <span>" + product + "</span>.</p>"
+            document.getElementById('n2').style.display = "inline";
+        }
+        if (opt === "/") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Quotient Of <span>" + n1 + "</span> and <span>" + n2 + "</span>  is  <span>" + quotient + "</span>.</p>"
+            document.getElementById('n2').style.display = "inline";
+        }
+        if (opt === "square") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Square Of <span>" + n1 + "<sup>2</sup></span>  is  <span>" + n1*n1 + "</span>.</p>"
+            document.getElementById('n2').style.display = "none";
+        }
+        if (opt === "cube") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Cube Of <span>" + n1 + "<sup>3</sup></span>  is  <span>" + n1*n1*n1 + "</span>.</p>"
+            document.getElementById('n2').style.display = "none";
+        }
+        if (opt === "power") {
+            res.innerHTML = "<p style='font-weight:700;color:black; font-size:20px;'>The Answer Of <span>" + n1 + "</span><span><sup>" + n2 + "</sup></span>  is  <span>" + Math.pow(n1,n2) + "</span>.</p>"
+            document.getElementById('n2').style.display = "inline";
+        }
+
+    }
+}    </script>
+    <style>
+        ::-webkit-scrollbar{
+    width: 3px;
+}
+*{
+    padding: 0;
+    margin: 0;
+    outline: none;
+}
+
+body{
+    background: url('/piks/Bg.jpg');
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+}
+
+.cont{
+    height: 500px;
+    width: 650px;
+    background: rgba(255,255,255,0.6);
+    filter: blur(5px);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+img{
+    border: 4px solid white;
+    border-radius: 50%;
+    display: inline;
+}
+
+h2{
+    transform: translate(1px);
+}
+
+input{
+    display: inline;
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+select{
+    height: 30px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+button{
+    height: 30px;
+    width: 120px;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #fff;
+    color: #000;
+    transition: 1s;
+}
+
+button:hover{
+    background: #000;
+    color: white;
+}
+
+span, sup{
+    color: rgb(0, 38, 255);
+}
+       </style>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-p34f1UUtsS3wqzfto5wAAmdvj+osOnFyQFpp4Ua3gs/ZVWx6oOypYoCJhGGScy+8" crossorigin="anonymous"></script>
+
+</body>
+
+</html>

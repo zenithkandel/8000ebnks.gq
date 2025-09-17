@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<!-- Created By CodingNepal -->
+<html lang="en" dir="ltr">
+   <head>
+   <style>
+   @import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+  background: linear-gradient(115deg, #56d8e4 10%, #9f01ea 90%);
+}
+   </style>
+      <meta charset="utf-8">
+      <link rel="shortcut icon" href="https://www.8000ebnks.gq/piks/Skool_foto.png" type="image/x-icon">
+      <title>Contact us</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   </head>
+   <body>
+       <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="https://www.8000ebnks.gq/">Budhanilkantha School</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul style="color: white;" class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item" title="This Is The HomePage Of This Website" >
+                        <a class="nav-link active" aria-current="page" href="https://www.8000ebnks.gq/">Home</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has A Contact Form Which Helps You To Contact With Us" >
+                        <a class="nav-link" href="https://www.8000ebnks.gq/contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has The Bio-Data Of The Creators Of This Website" >
+                        <a class="nav-link" href="https://www.8000ebnks.gq/about.html">About Us</a>
+                    </li>
+                    <li class="nav-item" title="This Page Has Your And Your Friend's Name, Roll-No, Aim, Photo." >
+                        <a class="nav-link" href="https://www.8000ebnks.gq/id.html">Student Id</a>
+                    </li>
+                    <li class="nav-item dropdown" >
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          More From Us
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                          <li><a class="dropdown-item"  href="https://www.8000ebnks.gq/tc.html">Time Converter</a></li>
+                          <li title="This Page Has A Simple Calculator."  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/calc.html">Calculator</a></li>
+                          <li title="This Page Has A Thin Which Makes The Text Reversed, For Example Hello-olleH."  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/reverser">Text Reverser</a></li>
+                          <li><hr class="dropdown-divider"></li>
+                          <li title="This Page Has All The Sources Which Were Used To Make This Website"  ><a class="dropdown-item"  href="https://www.8000ebnks.gq/src">Source</a></li>
+                        </ul>
+                      </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <form action="process.php">
+        <h3>Contact Us</h3> <br>
+        <input name="name" required type="text" id="name" placeholder="Name"><br><br>
+        <input name="email" required type="email" id="email" placeholder="Email"><br><br>
+        <textarea name="message" required type="text" id="message" placeholder="Message"></textarea><br><br>
+        <button class="btn" type="submit" name="submit">Send!</button>
+        <p class="status"></p>
+        </form>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js" integrity="sha256-/H4YS+7aYb9kJ5OKhFYPUjSJdrtV6AeyJOtTkw6X72o=" crossorigin="anonymous"></script>
+        <style>
+               @import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+               *{
+                   transition: 0.4s;
+                   font-family: poppins;
+               }
+               *::selection{
+                   background:purple;
+                   color:white;
+               }
+            #name{
+                height: 35px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+            }
+
+            #name:focus{
+                width: 250px;
+                border: 3px solid #1c9aa3;
+            }
+
+            #email{
+                height: 35px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+            }
+
+            #email:focus{
+                width: 250px;
+                border: 3px solid #1c9aa3;
+            }
+
+            #message{
+                height: 135px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+            }
+
+            #message:focus{
+                width: 250px;
+                border: 3px solid #1c9aa3;
+            }
+            form{
+                position:absolute;
+                top:50%;
+                left:50%;
+                transform: translate(-50%, -50%);
+                background: rgba(194, 182, 182, 0.342);
+                width: fit-content;
+                height: fit-content;
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: rgba(78, 77, 77, 0.432) 6px 8px 6px;
+                text-align: center;
+            }
+            .btn{
+                background:white;
+                cursor: pointer;
+                height: 35px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+            }
+            .btn:focus{
+                 width: 250px;
+                border: 3px solid #1c9aa3;
+            }
+            .status{
+                color: rgb(27, 221, 27);
+                font-weight: bold;
+                font-size: larger;
+            }
+            body{
+                padding: 0;
+                margin: 0;
+                height: 100vh;
+                width: 100vw;
+                background: linear-gradient(115deg, #56d8e4 10%, #9f01ea 90%);
+            }
+        </style>
+        <script>
+            if (location.href.includes("#submitted")) {
+                document.querySelector(".status").innerHTML = "Sent Successfully!";
+                setTimeout(() => {
+                    document.querySelector(".status").innerHTML = "";
+                }, 2000);
+            }
+        </script>
+   </body>
+   <!-- <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script> -->
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+</html>

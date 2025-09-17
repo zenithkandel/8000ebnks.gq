@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+        <style>
+               @import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+               *{
+                   font-family: poppins;
+               }
+            #username{
+                height: 35px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+            }
+
+            #username:focus{
+               background:white;
+                border: 3px solid #1c9aa3;
+            }
+
+            #password{
+                height: 35px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+            }
+
+            #password:focus{
+               background:white;
+                border: 3px solid #1c9aa3;
+            }
+            label{
+                font-size: large;
+                cursor: pointer;
+            }
+
+
+
+            .form{
+                position:absolute;
+                top:50%;
+                left:50%;
+                transform: translate(-50%, -50%);
+                background: rgba(194, 182, 182, 0.342);
+                width: fit-content;
+                height: fit-content;
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: rgba(78, 77, 77, 0.432) 6px 8px 6px;
+                text-align: center;
+            }
+            button{
+                cursor: pointer;
+                height: 35px;
+                width: 245px;
+                border: 3px solid black;
+                border-radius: 10px;
+                padding: 4px;
+                text-align: center;
+                font-family: poppins;
+                font-weight: bold;
+                outline: none;
+                /*background:white; */
+            }
+            .status{
+                color: rgb(27, 221, 27);
+                font-weight: bold;
+                font-size: larger;
+            }
+            body{
+                padding: 0;
+                margin: 0;
+                height: 100vh;
+                width: 100vw;
+                background: linear-gradient(115deg, #56d8e4 10%, #9f01ea 90%);
+            }
+
+            #checkbox{
+                cursor: pointer;
+                height: 15px;
+                width:15px;
+            }
+        </style>
+</head>
+<body>
+    <div class="form">
+        <h2>Login</h2> <br>
+        <input required type="text" id="username" placeholder="Username"><br><br>
+        <input required type="password" id="password" placeholder="Password"><br><br>
+        <input type="checkbox" id="checkbox" onclick="check()"><label for="checkbox">Show Password</label><br><br>
+        <button onclick="login()" type="submit">Login!</button>
+        <p class="status"></p>
+    </div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.2/rollups/aes.js" integrity="sha256-/H4YS+7aYb9kJ5OKhFYPUjSJdrtV6AeyJOtTkw6X72o=" crossorigin="anonymous"></script>
+        <script>
+            function _0x4923(_0x555ccb,_0x3f1898){const _0x2377bc=_0x2377();return _0x4923=function(_0x492308,_0xa0b4d0){_0x492308=_0x492308-0xe7;let _0x58f376=_0x2377bc[_0x492308];if(_0x4923['aJeLTo']===undefined){var _0x5d713d=function(_0x2978d3){const _0x447bd1='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x49e804='',_0xe583d='';for(let _0x2c5410=0x0,_0x2ff85c,_0x3a9791,_0x275304=0x0;_0x3a9791=_0x2978d3['charAt'](_0x275304++);~_0x3a9791&&(_0x2ff85c=_0x2c5410%0x4?_0x2ff85c*0x40+_0x3a9791:_0x3a9791,_0x2c5410++%0x4)?_0x49e804+=String['fromCharCode'](0xff&_0x2ff85c>>(-0x2*_0x2c5410&0x6)):0x0){_0x3a9791=_0x447bd1['indexOf'](_0x3a9791);}for(let _0x5b43a1=0x0,_0x301298=_0x49e804['length'];_0x5b43a1<_0x301298;_0x5b43a1++){_0xe583d+='%'+('00'+_0x49e804['charCodeAt'](_0x5b43a1)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xe583d);};_0x4923['PfErkX']=_0x5d713d,_0x555ccb=arguments,_0x4923['aJeLTo']=!![];}const _0x28b41e=_0x2377bc[0x0],_0x381f02=_0x492308+_0x28b41e,_0x3d6be4=_0x555ccb[_0x381f02];return!_0x3d6be4?(_0x58f376=_0x4923['PfErkX'](_0x58f376),_0x555ccb[_0x381f02]=_0x58f376):_0x58f376=_0x3d6be4,_0x58f376;},_0x4923(_0x555ccb,_0x3f1898);}function _0x2377(){const _0x23f520=['tCoAgaNdVcqC','W4KTWQK','sIfoW5aqsCkq','y2XLyxi','Dg9Y','ESkzW5JcLa','WObzWPldGG','BCo0WOeAW6RcSx5B','Dgv4DenVBNrLBG','Dgv4Da','mtG2ndKYohjqrwnxAG','mJmWmdm2ng1KvLftvq','arRcHfJdINaGWOGcWOW5q8oi','ntiXmdG1rLP6wLDN','mtK2mdq1mgnXD1zTqW','oN/cTmojbehcLCkX','CxvLCNLtzwXLyW','D2vHCMvHzg1PBG','C2v0sxrLBq','W7XtbSkXBSoQoYldJmouW5GkWPS','x3nLBgy','z2v0rwXLBwvUDa','qNLjza','mJC2ndeYngTWEwrNCq','mCoNmvZcQa','W75KEcNdMSktvrSyW4afnmov','W4/cP8kHuruDetVdOaW','mty0oda1mNnZtLfRAa','DMfSDwu','WRRdL0nOp8km','i3vZzxjUyw1L','W6ZcJ8kaW6BcPGyv','WQ1NuSoup8kfjHhcQM3dU8ov'];_0x2377=function(){return _0x23f520;};return _0x2377();}function _0x2978(_0x555ccb,_0x3f1898){const _0x2377bc=_0x2377();return _0x2978=function(_0x492308,_0xa0b4d0){_0x492308=_0x492308-0xe7;let _0x58f376=_0x2377bc[_0x492308];if(_0x2978['bqkAAA']===undefined){var _0x5d713d=function(_0x447bd1){const _0x49e804='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0xe583d='',_0x2c5410='';for(let _0x2ff85c=0x0,_0x3a9791,_0x275304,_0x5b43a1=0x0;_0x275304=_0x447bd1['charAt'](_0x5b43a1++);~_0x275304&&(_0x3a9791=_0x2ff85c%0x4?_0x3a9791*0x40+_0x275304:_0x275304,_0x2ff85c++%0x4)?_0xe583d+=String['fromCharCode'](0xff&_0x3a9791>>(-0x2*_0x2ff85c&0x6)):0x0){_0x275304=_0x49e804['indexOf'](_0x275304);}for(let _0x301298=0x0,_0x4a3d5f=_0xe583d['length'];_0x301298<_0x4a3d5f;_0x301298++){_0x2c5410+='%'+('00'+_0xe583d['charCodeAt'](_0x301298)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x2c5410);};const _0x2978d3=function(_0x1fc3df,_0x1a99ab){let _0xc4b331=[],_0x3cbb8c=0x0,_0x5ea077,_0x150e44='';_0x1fc3df=_0x5d713d(_0x1fc3df);let _0x49bb04;for(_0x49bb04=0x0;_0x49bb04<0x100;_0x49bb04++){_0xc4b331[_0x49bb04]=_0x49bb04;}for(_0x49bb04=0x0;_0x49bb04<0x100;_0x49bb04++){_0x3cbb8c=(_0x3cbb8c+_0xc4b331[_0x49bb04]+_0x1a99ab['charCodeAt'](_0x49bb04%_0x1a99ab['length']))%0x100,_0x5ea077=_0xc4b331[_0x49bb04],_0xc4b331[_0x49bb04]=_0xc4b331[_0x3cbb8c],_0xc4b331[_0x3cbb8c]=_0x5ea077;}_0x49bb04=0x0,_0x3cbb8c=0x0;for(let _0x1fb24e=0x0;_0x1fb24e<_0x1fc3df['length'];_0x1fb24e++){_0x49bb04=(_0x49bb04+0x1)%0x100,_0x3cbb8c=(_0x3cbb8c+_0xc4b331[_0x49bb04])%0x100,_0x5ea077=_0xc4b331[_0x49bb04],_0xc4b331[_0x49bb04]=_0xc4b331[_0x3cbb8c],_0xc4b331[_0x3cbb8c]=_0x5ea077,_0x150e44+=String['fromCharCode'](_0x1fc3df['charCodeAt'](_0x1fb24e)^_0xc4b331[(_0xc4b331[_0x49bb04]+_0xc4b331[_0x3cbb8c])%0x100]);}return _0x150e44;};_0x2978['rPizGQ']=_0x2978d3,_0x555ccb=arguments,_0x2978['bqkAAA']=!![];}const _0x28b41e=_0x2377bc[0x0],_0x381f02=_0x492308+_0x28b41e,_0x3d6be4=_0x555ccb[_0x381f02];return!_0x3d6be4?(_0x2978['HsjEJO']===undefined&&(_0x2978['HsjEJO']=!![]),_0x58f376=_0x2978['rPizGQ'](_0x58f376,_0xa0b4d0),_0x555ccb[_0x381f02]=_0x58f376):_0x58f376=_0x3d6be4,_0x58f376;},_0x2978(_0x555ccb,_0x3f1898);}(function(_0x10ec4d,_0x119fc0){const _0x40487c=_0x2978,_0xae5fe7=_0x4923,_0x43914c=_0x10ec4d();while(!![]){try{const _0x2a35b5=-parseInt(_0xae5fe7(0xff))/0x1+-parseInt(_0x40487c(0xf4,'l1fu'))/0x2*(-parseInt(_0x40487c(0xf1,'@qVK'))/0x3)+parseInt(_0xae5fe7(0xe8))/0x4+-parseInt(_0xae5fe7(0x100))/0x5+parseInt(_0x40487c(0xfe,'S%GU'))/0x6+-parseInt(_0xae5fe7(0xec))/0x7+parseInt(_0xae5fe7(0xfc))/0x8;if(_0x2a35b5===_0x119fc0)break;else _0x43914c['push'](_0x43914c['shift']());}catch(_0xf6da12){_0x43914c['push'](_0x43914c['shift']());}}}(_0x2377,0x55af7));function login(){const _0x3638b7=_0x2978,_0x285f18=_0x4923;let _0x275304=document[_0x285f18(0x102)+'tor'](_0x285f18(0xef)),_0x5b43a1=document[_0x285f18(0x102)+'tor']('#password'),_0x301298=document[_0x285f18(0x102)+_0x285f18(0xf6)](_0x3638b7(0xf2,'1C97')),_0x4a3d5f=document[_0x285f18(0x102)+_0x3638b7(0xf3,'I$Aa')]('#checkbox');_0x275304[_0x285f18(0xed)]===_0x3638b7(0xe9,'V7dR')&&_0x5b43a1[_0x285f18(0xed)]===_0x285f18(0x103)?(sessionStorage[_0x285f18(0x104)]('loggedin',!![]),_0x301298[_0x3638b7(0xeb,'d(pK')+'t']='Please\x20Wai'+'t...',setTimeout(()=>{const _0x1f847d=_0x285f18;window['open']('formdata.h'+'tml',_0x1f847d(0x106));},0x3e8)):(_0x301298[_0x285f18(0xfa)+'t']='wrong\x20user'+'name\x20or\x20pa'+_0x3638b7(0xee,'LUuw'),sessionStorage[_0x285f18(0xf5)]());}function check(){const _0x8ae7d9=_0x2978,_0x5d8136=_0x4923;let _0x1fc3df=document[_0x5d8136(0x107)+_0x5d8136(0xe7)]('password');_0x1fc3df[_0x8ae7d9(0xf8,'UY%p')]===_0x8ae7d9(0x101,'niRx')?_0x1fc3df['type']=_0x5d8136(0xfb):_0x1fc3df[_0x8ae7d9(0xf7,'X5QG')]=_0x8ae7d9(0xf9,'%STu');}
+        </script>
+</body>
+</html>
